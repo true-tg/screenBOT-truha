@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+truexa-card-bot:
+build: .
+container_name: truexa-card-bot
+restart: unless-stopped
+env_file:
+- .env
+environment:
+- BOT_TOKEN=${BOT_TOKEN}
